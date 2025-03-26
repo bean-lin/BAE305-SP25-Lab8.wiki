@@ -39,16 +39,17 @@ o	Battery pack
 ## Part 1: 
 
 
-### Step 1) Build the robot!
+### Step 1) Produce the robot circuit
 
 Use the previously assembled circuit from Lab 6 for the following tests. (Or reassemble from [Lab 6: Methods Part 2](https://github.com/bean-lin/BAE305-SP25-Lab6/wiki#part-2) for instructions on building circuit and coding controls)
 
-### Step 2)
+### Step 2) Test your driving/stopping code
 
 Ensure that the previous code from Lab 6 robot controls work correctly. (See [Lab 6: Results Part 2](https://github.com/bean-lin/BAE305-SP25-Lab6/wiki#part-2-1) for code)
 
-### Step 3) 
+### Step 3) Build your robot!
 
+First, mount the DC motors to the bottom of the breadboard. Then, attach the binder clip to raise the back side of the robot. After this, mount the battery pack onto the bottom of the robot. Make sure that it does not impede or block the movement of the wheels or get in the way of the binder clip.
 
 ### Step 4) 
 
