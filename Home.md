@@ -66,12 +66,15 @@ Create a new project and incorporate the project member names for a unique ID. T
 
 ### Step 3)
 
-In the app designer, designate a button for serial communication initialization, a label to display communication strings from the Arduino, and interface options for robot controls. Ensure the robot has at least 3 speeds and 4 directions (forwards, backwards, left, and right).
+In the app **Designer** workspace, designate a button for serial communication initialization, a label to display communication strings from the Arduino, and interface options for robot controls. Ensure the robot has at least 3 speeds and 4 directions (forwards, backwards, left, and right).
 
 ### Step 4) 
 
+From the **Connectivity** section, include a **Serial** component and from the **Sensors* section, include a **Clock** element.
 
 ### Step 5) 
+
+Switch to the **Blocks** section and produce the following block codes to communicate with the Arduino via bluetooth APK app.
 
 # Results: 
 
