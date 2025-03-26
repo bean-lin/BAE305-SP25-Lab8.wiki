@@ -42,7 +42,7 @@ o	Battery pack
 
 Use the previously assembled circuit from Lab 6 for the following tests. (Or reassemble from [Lab 6: Methods Part 2](https://github.com/bean-lin/BAE305-SP25-Lab6/wiki#part-2) for instructions on building circuit and coding controls)
 
-### Step 2) Test your driving/stopping code
+### Step 2) Test your ArduinoIDE operating code
 
 Ensure that the previous code from Lab 6 robot controls work correctly. (See [Lab 6: Results Part 2](https://github.com/bean-lin/BAE305-SP25-Lab6/wiki#part-2-1) for code)
 
@@ -60,13 +60,13 @@ Take note of the minimum speed necessary to move the whole car. This will likely
 
 Visit [http://appinventor.mit.edu/explore/ai2/setup.html](http://appinventor.mit.edu/explore/ai2/setup.html) for instructions on account creation.
 
-
 ### Step 2) Create your app workspace
 
 Create a new project and incorporate the project member names for a unique ID. This will help ID the when downloaded. 
 
 ### Step 3)
- 
+
+In the app designer, designate a button for serial communication initialization, a label to display communication strings from the Arduino, and interface options for robot controls. Ensure the robot has at least 3 speeds and 4 directions (forwards, backwards, left, and right).
 
 ### Step 4) 
 
