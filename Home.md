@@ -41,7 +41,7 @@ o	Battery pack
 
 ### Step 1) Build the robot!
 
-Using the previously assembled circuit (See [Lab 6 Part 2](https://github.com/bean-lin/BAE305-SP25-Lab6/wiki#part-2) for instructions on building circuit and coding controls)
+Use the previously assembled circuit (Or reassemble from [Lab 6 Part 2](https://github.com/bean-lin/BAE305-SP25-Lab6/wiki#part-2) for instructions on building circuit and coding controls)
 
 
 ### Step 2)
