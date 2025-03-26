@@ -77,7 +77,9 @@ In the app designer, designate a button for serial communication initialization,
 
 ## Part 1:
 
-**What was the minimum speed to move the whole robot????**
+**Robot minimum speed input????**
+
+The fully assembled robot is able to move forwards at a minimum of 50 out of 255 PWM (~20% Duty cycle). This is surprisingly similar to our results from Lab 6 where the minimum speed was also 50 out of 255 PWM. This indicates that the added weight of the assembled robot is not significantly different than the normal minimum motor load. However, when lowering the speed under 50, we did not notice one of the wheels moving while the other was stuck like in Lab 6.
 
 ## Part 2:
 
