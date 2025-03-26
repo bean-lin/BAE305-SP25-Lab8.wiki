@@ -16,7 +16,7 @@ _Objective: Familiarize yourself with the Arduino IDE and Red Board (Arduino UNO
 
 This lab will require the following equipment:
 
-emsp•	A Computer running Arduino IDE, and Chrome Browser.
+\emsp•	A Computer running Arduino IDE, and Chrome Browser.
 
 •	A smartphone running an Android OS with the MIT AI2 Companion app installed.
 
