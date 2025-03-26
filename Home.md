@@ -36,8 +36,7 @@ o	Battery pack
 
 •	An HC-05 Bluetooth UART Module
 
-## Part 1: 
-
+## Part 1: Robot assembly
 
 ### Step 1) Produce the robot circuit
 
@@ -51,16 +50,16 @@ Ensure that the previous code from Lab 6 robot controls work correctly. (See [La
 
 First, mount the DC motors to the bottom of the breadboard. Then, attach the binder clip to raise the back side of the robot. After this, mount the battery pack onto the bottom of the robot. Make sure that it does not impede or block the movement of the wheels or get in the way of the binder clip.
 
-### Step 4) 
+## Part 2: App development
+
+### Step 1) Create an App Inventor 2 account
+
+Visit [http://appinventor.mit.edu/explore/ai2/setup.html](http://appinventor.mit.edu/explore/ai2/setup.html) for instructions on account creation.
 
 
-## Part 2: 
+### Step 2) Create your app workspace
 
-### Step 1) 
-
-
-### Step 2)
- 
+Create a new project and incorporate the project member names for a unique ID. This will help ID the when downloaded. 
 
 ### Step 3)
  
