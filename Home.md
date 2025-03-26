@@ -60,23 +60,23 @@ Take note of the minimum speed necessary to move the whole car. This will likely
 
 Visit [http://appinventor.mit.edu/explore/ai2/setup.html](http://appinventor.mit.edu/explore/ai2/setup.html) for instructions on account creation.
 
-### Step 2) Create your app workspace
+### Step 2) Create the project
 
 Create a new project and incorporate the project member names for a unique ID. This will help ID the when downloaded. 
 
-### Step 3)
+### Step 3) Design your app interface
 
 In the app **Designer** workspace, designate a button for serial communication initialization, a label to display communication strings from the Arduino, and interface options for robot controls. Ensure the robot has at least 3 speeds and 4 directions (forwards, backwards, left, and right).
 
 **Add app design screenshot**
 
-### Step 4) 
+### Step 4) ???
 
 From the **Connectivity** section, include a **Serial** component and from the **Sensors* section, include a **Clock** element.
 
-### Step 5) 
+### Step 5) App logic
 
-Switch to the **Blocks** section and produce the following block codes to communicate with the Arduino via bluetooth APK app.
+Switch to the **Blocks** section and produce the following block codes to communicate with the Arduino via Bluetooth APK app.
 
 **Add screenshot of blocks from website**
 
