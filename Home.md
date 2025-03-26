@@ -75,13 +75,11 @@ Create a new project and incorporate the project member names for a unique ID. T
 
 # Results: 
 
-## Section 1: 
-
-### Part 1
+## Part 1:
 
 **What was the minimum speed to move the whole robot????**
 
-### Part 2
+## Part 2:
 
 # Discussion: 
 
