@@ -22,15 +22,15 @@ This lab will require the following equipment:
 
 •	SparkFun Inventor’s kit
 
-	o	RedBoard
+o	RedBoard
 
-	o	Ultrasonic sensor
+o	Ultrasonic sensor
 
-	o	Two motors
+o	Two motors
 
-	o	Motor Driver
+o	Motor Driver
 
-	o	Battery pack
+o	Battery pack
 
 •	A cable/adaptor to connect the smartphone to the RedBoard.
 
