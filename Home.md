@@ -16,15 +16,24 @@ _Objective: Familiarize yourself with the Arduino IDE and Red Board (Arduino UNO
 
 This lab will require the following equipment:
 
-•	A Computer running Arduino IDE, and Chrome Browser.
+emsp •	A Computer running Arduino IDE, and Chrome Browser.
+
 •	A smartphone running an Android OS with the MIT AI2 Companion app installed.
+
 •	SparkFun Inventor’s kit
+
 o	RedBoard
+
 o	Ultrasonic sensor
+
 o	Two motors
+
 o	Motor Driver
+
 o	Battery pack
+
 •	A cable/adaptor to connect the smartphone to the RedBoard.
+
 •	An HC-05 Bluetooth UART Module
 
 ## Part 1: 
