@@ -106,10 +106,15 @@ We wired the HC-05 Bluetooth module to pins 2 and 3 of the RedBoard using a volt
 
 # Discussion: 
 
+This lab built directly on our previous work, and we found the coding portion to be straightforward. We successfully adapted our existing Arduino code to accept command strings from the app, allowing for consistent integration with the block-based control interface in MIT App Inventor. With that foundation in place, we proceeded to set up the hardware for Bluetooth communication by wiring the HC-05 module to the RedBoard using the appropriate voltage divider.
+
+While the app interface and serial control were completed and tested, we were unable to finalize the Bluetooth communication. Although the circuit was fully wired and the module was able to pair with our devices, we did not finish implementing the necessary block logic in the app to support Bluetooth control. Aside from this incomplete portion, the rest of the lab was completed without major issues. The robot operated reliably under serial input, and the app design is ready for future Bluetooth testing.
 ## Discussion Question:
 
 **In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?**
 
-
-
 # Conclusion: 
+
+This lab demonstrated how a mobile app interface can be integrated with a motorized microcontroller to enable wireless robot control. By building on our previous code, we were able to develop a functional system that could interpret structured string inputs to drive a two-wheeled robot using the Arduino IDE and RedBoard. The robot responded reliably to directional commands entered through the Serial Monitor, and we validated the performance of our ultrasonic obstacle detection system.
+
+We also successfully designed and implemented a custom app interface using MIT App Inventor 2, replicating the serial command structure used in Lab 6. Although we completed the hardware setup for Bluetooth communication using the HC-05 module, we were unable to finish testing due to time constraints. Despite this, our progress laid a solid foundation for future integration of Bluetooth control, and we now have a clearer understanding of how to bridge software and hardware communication systems in embedded robotics.
