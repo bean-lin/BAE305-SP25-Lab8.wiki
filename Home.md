@@ -84,11 +84,9 @@ From the **Connectivity** section, include a **Serial** component and from the *
 
 ### Step 5) App logic
 
-Switch to the **Blocks** section and produce the following block codes to communicate with the Arduino via Bluetooth APK app.
+Switch to the **Blocks** section and produce the following block codes to communicate with the Arduino via Bluetooth APK app. The code corresponding to the buttons that control the robot's direction is shown below. The logic governing the robot's speed and duration are structured similarly and have been excluded for brevity but can be viewed in the project's full repository. 
 
-**Add screenshot of blocks from website**
-
-![](https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8%20BluetoothBlockCode.png)
+![]https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8%20DirectionSelectBlockCode.png
 
 # Results: 
 
@@ -115,7 +113,9 @@ The HC-05 Bluetooth module was wired to pins 2 and 3 of the RedBoard with a volt
 
 This lab built directly on our previous work, and we found the coding portion to be intuitive. We modified our existing Arduino sketch to accept structured string commands, enabling integration with the control logic built in MIT App Inventor. Once the app was complete, we wired the HC-05 Bluetooth module and verified pairing with Android devices.
 
-Although the Bluetooth circuit was functional and the app design complete, we did not finalize the block logic required to transmit commands over Bluetooth. Aside from this limitation, the robot operated reliably under USB serial control, and the system is ready for future wireless testing.
+Although the Bluetooth circuit was functional and the app design complete, we did not finalize the block logic required to transmit commands over Bluetooth. Aside from this limitation, the robot operated reliably under USB serial control, and the system is ready for future wireless testing. The code initializing Bluetooth integration can be seen below but would require further integration into button controls for full functionality.
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8%20BluetoothBlockCode.png)
 
 ## Discussion Question:
 
