@@ -8,7 +8,11 @@
 
 # Lab Summary
 
+In this lab, we explored how to extend microcontroller-based motor control into a mobile application framework by combining hardware, coding, and app development tools. Our primary objective was to control a robot built from the SparkFun Inventor’s Kit using a custom app built in MIT App Inventor 2. By integrating serial communication with direct motor control on the Arduino RedBoard, we were able to replicate and build upon our earlier work from Lab 6.
 
+We assembled a two-wheeled robot, reused previous Arduino code for motion control, and configured it to accept structured string inputs. We then created a mobile app interface capable of sending these inputs via USB serial communication, successfully moving the robot using app buttons for speed and direction. Although we wired and prepared the HC-05 Bluetooth module for wireless communication, we ran out of time to complete and test the Bluetooth control system.
+
+Overall, this lab helped reinforce our understanding of serial input parsing, real-time motor response, and how software interfaces can extend the functionality of embedded hardware systems.
 
 # Methods/Tests: 
 
@@ -99,7 +103,7 @@ Our final uploaded code through ArduinoIDE can be found [here](https://github.co
 ## Part 2: App Interface and Design
 Using MIT App Inventor 2, we created a simple control app for the robot (our unique design is shown here). The interface included buttons for four directions, three speed levels, a connect button, and a label to display messages from the Arduino. Each control sent a formatted command (e.g., "f 2 50") through a WriteSerial block, designed to replicate the Serial Monitor input from Lab 6.
 
-The app was successfully previewed and tested using the AI2 Companion on an Android device. All layout and logic blocks functioned as expected in the emulator. While the .apk was built and installed, we were unable to fully test app-to-robot control due to issues with Bluetooth communication.
+The app was successfully previewed and tested using the AI2 Companion on an Android device. All layout and logic blocks functioned as expected in the emulator.
 
 ## Part 3: Bluetooth Integration
 We wired the HC-05 Bluetooth module to pins 2 and 3 of the RedBoard using a voltage divider for safe RX input and confirmed power and pairing on multiple Android phones. However, we ran out of time during this section and were unable to complete running the vehicle through bluetooth.
