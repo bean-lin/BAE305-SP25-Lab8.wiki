@@ -90,11 +90,19 @@ Switch to the **Blocks** section and produce the following block codes to commun
 
 ## Part 1:
 
-**Robot minimum speed input????**
+###Robot minimum speed input
 
 The fully assembled robot is able to move forwards at a minimum of 50 out of 255 PWM (~20% Duty cycle). This is surprisingly similar to our results from Lab 6 where the minimum speed was also 50 out of 255 PWM. This indicates that the added weight of the assembled robot is not significantly different than the normal minimum motor load. However, when lowering the speed under 50, we did not notice one of the wheels moving while the other was stuck like in Lab 6. Additionally, faced any resistance or obstacles (computer chords, a small bump, a rubbing wire) the wheels would halt at this speed, meaning a speed of 50 would be nonviable. Thus, we increased our minimum speed to 80, a speed which was able to reliably handle the load added onto the motors.
 
-## Part 2:
+Our final uploaded code through ArduinoIDE was as follows.
+
+## Part 2: App Interface and Design
+Using MIT App Inventor 2, we created a simple control app for the robot (our unique design is shown here). The interface included buttons for four directions, three speed levels, a connect button, and a label to display messages from the Arduino. Each control sent a formatted command (e.g., "f 2 50") through a WriteSerial block, designed to replicate the Serial Monitor input from Lab 6.
+
+The app was successfully previewed and tested using the AI2 Companion on an Android device. All layout and logic blocks functioned as expected in the emulator. While the .apk was built and installed, we were unable to fully test app-to-robot control due to issues with Bluetooth communication.
+
+## Part 3: Bluetooth Integration
+We wired the HC-05 Bluetooth module to pins 2 and 3 of the RedBoard using a voltage divider for safe RX input and confirmed power and pairing on multiple Android phones. However, we ran out of time during this section and were unable to complete running the vehicle through bluetooth.
 
 # Discussion: 
 
