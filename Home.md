@@ -121,6 +121,8 @@ Although the Bluetooth circuit was functional and the app design complete, we di
 
 **In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?**
 
+In Lab 6, we found that the motors began to turn at around 50 out of 255 PWM. When we tested the fully assembled robot in this lab, we found that the same minimum speed of 50 still caused the wheels to turn. However, it wasn’t consistent—sometimes one wheel would stall or the robot wouldn’t move at all if there was any extra resistance, like a bump in the floor or a dragging wire. Because of that, we decided to raise the minimum speed to 80 out of 255. At that value, the robot was able to move more reliably and handle minor obstacles without stalling. So while the minimum speed technically stayed the same, the practical minimum was higher once the full robot was assembled.
+
 # Conclusion: 
 
 This lab demonstrated how a mobile app interface can be integrated with a motorized microcontroller to enable wireless robot control. By building on our previous code, we were able to develop a functional system that could interpret structured string inputs to drive a two-wheeled robot using the Arduino IDE and RedBoard. The robot responded reliably to directional commands entered through the Serial Monitor, and we validated the performance of our ultrasonic obstacle detection system.
