@@ -106,16 +106,17 @@ We tested the interface using the AI2 Companion app on an Android device. All la
 
 ## Part 3: Bluetooth Integration
 
-The HC-05 Bluetooth module was wired to pins 2 and 3 of the RedBoard with a voltage divider on the RX pin. The module powered on and paired successfully with Android phones. However, we were unable to complete wireless robot control due to time limitations, and full Bluetooth functionality was not tested during this lab session.
+The HC-05 Bluetooth module was wired to pins 2 and 3 of the RedBoard with a voltage divider on the RX pin. The module powered on and paired successfully with Android phones. However, we were unable to complete wireless robot control due to time limitations, and full Bluetooth functionality was not tested during this lab session. 
 
+The code initializing Bluetooth integration can be seen below, but further integration would be needed for full wireless operation.
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8%20BluetoothBlockCode.png)
 
 # Discussion
 
 This lab built directly on our previous work, and we found the coding portion to be intuitive. We modified our existing Arduino sketch to accept structured string commands, enabling integration with the control logic built in MIT App Inventor. Once the app was complete, we wired the HC-05 Bluetooth module and verified pairing with Android devices.
 
-Although the Bluetooth circuit was functional and the app design complete, we did not finalize the block logic required to transmit commands over Bluetooth. Aside from this limitation, the robot operated reliably under USB serial control, and the system is ready for future wireless testing. The code initializing Bluetooth integration can be seen below but would require further integration into button controls for full functionality.
-
-![](https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8%20BluetoothBlockCode.png)
+Although the Bluetooth circuit was functional and the app design complete, we did not finalize the block logic required to transmit commands over Bluetooth. Aside from this limitation, the robot operated reliably under USB serial control, and the system is ready for future wireless testing. 
 
 ## Discussion Question:
 
