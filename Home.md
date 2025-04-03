@@ -8,11 +8,11 @@
 
 # Lab Summary
 
-In this lab, we explored how to extend microcontroller-based motor control into a mobile application framework by combining hardware, coding, and app development tools. Our primary objective was to control a robot built from the SparkFun Inventor’s Kit using a custom app built in MIT App Inventor 2. By integrating serial communication with direct motor control on the Arduino RedBoard, we were able to replicate and build upon our earlier work from Lab 6.
+In this lab, we explored how to extend microcontroller-based motor control into a mobile application framework by combining hardware, coding, and app development tools. Our primary objective was to control a robot built from the SparkFun Inventor’s Kit using a custom app designed in MIT App Inventor 2. By integrating serial communication with motor control on the Arduino RedBoard, we built upon our earlier work from Lab 6.
 
-We assembled a two-wheeled robot, reused previous Arduino code for motion control, and configured it to accept structured string inputs. We then created a mobile app interface capable of sending these inputs via USB serial communication, successfully moving the robot using app buttons for speed and direction. Although we wired and prepared the HC-05 Bluetooth module for wireless communication, we ran out of time to complete and test the Bluetooth control system.
+We assembled a two-wheeled robot, adapted existing Arduino code to accept structured string commands, and confirmed motion control using serial input. We then created a mobile app that replicated these commands using USB serial communication. While the HC-05 Bluetooth module was wired and successfully paired, testing could not be completed due to time constraints.
 
-Overall, this lab helped reinforce our understanding of serial input parsing, real-time motor response, and how software interfaces can extend the functionality of embedded hardware systems.
+Overall, this lab reinforced our understanding of real-time embedded control, user interface design, and communication between hardware and mobile software.
 
 # Methods/Tests: 
 
@@ -66,7 +66,7 @@ Visit [http://appinventor.mit.edu/explore/ai2/setup.html](http://appinventor.mit
 
 ### Step 2) Create the project
 
-Create a new project and incorporate the project member names for a unique ID. This will help ID the when downloaded. 
+Create a new project and incorporate the project member names for a unique ID. This will help identify the app when downloaded.
 
 ### Step 3) Design your app interface
 
@@ -101,18 +101,22 @@ The fully assembled robot is able to move forwards at a minimum of 50 out of 255
 Our final uploaded code through ArduinoIDE can be found [here](https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8_CarController.ino).
 
 ## Part 2: App Interface and Design
-Using MIT App Inventor 2, we created a simple control app for the robot (our unique design is shown here). The interface included buttons for four directions, three speed levels, a connect button, and a label to display messages from the Arduino. Each control sent a formatted command (e.g., "f 2 50") through a WriteSerial block, designed to replicate the Serial Monitor input from Lab 6.
 
-The app was successfully previewed and tested using the AI2 Companion on an Android device. All layout and logic blocks functioned as expected in the emulator.
+We designed a control app in MIT App Inventor 2 with four directional buttons, three speed levels, a serial connect button, and a label to display messages from the Arduino. Each control sent a formatted string (e.g., `"f 2 50"`) using the `WriteSerial` block to replicate the Serial Monitor input used in Lab 6.
+
+We tested the interface using the AI2 Companion app on an Android device. All layout elements and logic blocks functioned as expected in emulator and live preview modes.
 
 ## Part 3: Bluetooth Integration
-We wired the HC-05 Bluetooth module to pins 2 and 3 of the RedBoard using a voltage divider for safe RX input and confirmed power and pairing on multiple Android phones. However, we ran out of time during this section and were unable to complete running the vehicle through bluetooth.
 
-# Discussion: 
+The HC-05 Bluetooth module was wired to pins 2 and 3 of the RedBoard with a voltage divider on the RX pin. The module powered on and paired successfully with Android phones. However, we were unable to complete wireless robot control due to time limitations, and full Bluetooth functionality was not tested during this lab session.
 
-This lab built directly on our previous work, and we found the coding portion to be straightforward. We successfully adapted our existing Arduino code to accept command strings from the app, allowing for consistent integration with the block-based control interface in MIT App Inventor. With that foundation in place, we proceeded to set up the hardware for Bluetooth communication by wiring the HC-05 module to the RedBoard using the appropriate voltage divider.
 
-While the app interface and serial control were completed and tested, we were unable to finalize the Bluetooth communication. Although the circuit was fully wired and the module was able to pair with our devices, we did not finish implementing the necessary block logic in the app to support Bluetooth control. Aside from this incomplete portion, the rest of the lab was completed without major issues. The robot operated reliably under serial input, and the app design is ready for future Bluetooth testing.
+# Discussion
+
+This lab built directly on our previous work, and we found the coding portion to be intuitive. We modified our existing Arduino sketch to accept structured string commands, enabling integration with the control logic built in MIT App Inventor. Once the app was complete, we wired the HC-05 Bluetooth module and verified pairing with Android devices.
+
+Although the Bluetooth circuit was functional and the app design complete, we did not finalize the block logic required to transmit commands over Bluetooth. Aside from this limitation, the robot operated reliably under USB serial control, and the system is ready for future wireless testing.
+
 ## Discussion Question:
 
 **In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?**
