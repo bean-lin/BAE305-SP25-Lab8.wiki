@@ -90,11 +90,11 @@ Switch to the **Blocks** section and produce the following block codes to commun
 
 ## Part 1:
 
-###Robot minimum speed input
+### Robot minimum speed input
 
 The fully assembled robot is able to move forwards at a minimum of 50 out of 255 PWM (~20% Duty cycle). This is surprisingly similar to our results from Lab 6 where the minimum speed was also 50 out of 255 PWM. This indicates that the added weight of the assembled robot is not significantly different than the normal minimum motor load. However, when lowering the speed under 50, we did not notice one of the wheels moving while the other was stuck like in Lab 6. Additionally, faced any resistance or obstacles (computer chords, a small bump, a rubbing wire) the wheels would halt at this speed, meaning a speed of 50 would be nonviable. Thus, we increased our minimum speed to 80, a speed which was able to reliably handle the load added onto the motors.
 
-Our final uploaded code through ArduinoIDE was as follows.
+Our final uploaded code through ArduinoIDE can be found [here](https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8_CarController.ino).
 
 ## Part 2: App Interface and Design
 Using MIT App Inventor 2, we created a simple control app for the robot (our unique design is shown here). The interface included buttons for four directions, three speed levels, a connect button, and a label to display messages from the Arduino. Each control sent a formatted command (e.g., "f 2 50") through a WriteSerial block, designed to replicate the Serial Monitor input from Lab 6.
