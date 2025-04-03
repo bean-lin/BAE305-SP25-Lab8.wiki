@@ -70,15 +70,21 @@ In the app **Designer** workspace, designate a button for serial communication i
 
 **Add app design screenshot**
 
-### Step 4) ???
+![](https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8%20ScreenPart3.png)
 
-From the **Connectivity** section, include a **Serial** component and from the **Sensors* section, include a **Clock** element.
+### Step 4) Serial Operation
+
+From the **Connectivity** section, include a **Serial** component and from the **Sensors* section, include a **Clock** element. These two components will work in tandem to read and write data to the Arduino, replacing the Serial Monitor keyboard input that was utilized in the previous lab. 
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8%20InitializationSerialOperation.png)
 
 ### Step 5) App logic
 
 Switch to the **Blocks** section and produce the following block codes to communicate with the Arduino via Bluetooth APK app.
 
 **Add screenshot of blocks from website**
+
+![](https://github.com/bean-lin/BAE305-SP25-Lab8/blob/main/Lab8%20BluetoothBlockCode.png)
 
 # Results: 
 
